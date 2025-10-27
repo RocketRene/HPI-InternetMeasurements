@@ -40,6 +40,13 @@ print(f"Average {np_times.mean()} ms")
 print(f"Median {np.percentile(np_times, 50)} ms")
 
 
+# Histogram
+# TODO: think about what to do with outliers
 histogram = sns.histplot(np_times)
-plt.savefig("ping-histogram.png")
-plt.show()
+plt.savefig(f"ping-histogram-{filename}.png")
+print(f"saved histogram to: ping-histogram-{filename}.png")
+
+cdf = sns.ecdfplot(data=np_times)
+# TODO: make the plots nicer with a proper legend
+plt.savefig(f"ping-cdf-{filename}.png")
+print(f"saved cdf plot to: ping-cdf-{filename}.png")

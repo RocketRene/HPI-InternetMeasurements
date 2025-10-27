@@ -1,0 +1,11 @@
+{
+    "hostname": "hpi.de",
+    "ping_rtt_array": [],
+    "min_ping": 0.0,
+    "max_ping": 0.0,
+    "average_ping": 0.0,
+    "median_ping": 0.0,
+    "histogram_plot_filepath": "",
+    "cdf_plot_filepath": "",
+    "traceroute_hops_per_measurement": []
+}

@@ -5,8 +5,16 @@ pkgs.mkShell {
     python312
     python312Packages.numpy
     python312Packages.seaborn
+    python312Packages.jupyter-core
+    python312Packages.jupyter
+    python312Packages.jupyterlab
     uv
     stdenv.cc.cc.lib
+    typst
+    traceroute
+    unixtools.ping
+    curl
+    angle-grinder
   ];
 
   shellHook = ''
